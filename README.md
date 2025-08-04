@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Novojit Saha
 
-<!--
-**novojitsaha/novojitsaha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like to think of myself as a digital product builder, someone who enjoys taking an idea and turning it into a real-world solution. This passion led me to explore the full pipeline of software development, from design to deployment, within a production environment. My current focus is on deepening my understanding of scalable system design, distributed architectures and low latency programming. 
+
+
+### 🌐 My Featured Web Projects
+- 🔗 [**Library Management System API**](https://github.com/novojitsaha/library_mgmt_system): A RESTFul API built with Java and SpringBoot for library management.
+
+### 🤖 My Featured ML Projects
+- 🔗 [**Topic Modelling with BERTopic & LLMs**](https://github.com/novojitsaha/getfocus_assignment): A topic modelling experiment for patent data using [BERTopic](https://maartengr.github.io/BERTopic/index.html) and other LLMs.
+
+### 🌀 My Featured DevOps Projects
+- 🔗 [**AWS Terraform**](https://github.com/novojitsaha/aws_terraform): A highly available and fault tolerant AWS architecture with Terraform.
+  
+### 💼 What I’m Looking For
+I'm currently open to **part-time or freelance full stack software developer roles**, where I can contribute to real projects and grow as a builder.
+
+### 🧠 Technologies I Enjoy
+`TypeScript` `React` `Node.js` `Go` `Python` `Java` `SpringBoot` `PostgreSQL` `Azure` `AWS` `Terraform`
+
+📫 Feel free to reach out → [novojitsaha@hotmail.com](mailto:novojitsaha@hotmail.com)
+
+👨‍💼 Connect with me on → [LinkedIn](https://www.linkedin.com/in/novojitsaha/)
+
+### 🤪 A GIF that combines both a TV show and a feeling I enjoy:
+<div align="center">
+  <img height="250" src="programming.gif"/>
+</div>
+
+
