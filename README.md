@@ -11,7 +11,7 @@ I like to think of myself as a digital product builder, someone who enjoys takin
 ### 🤖 My Featured ML Projects
 - 🔗 [**Topic Modelling with BERTopic & LLMs**](https://github.com/novojitsaha/getfocus_assignment): A topic modelling experiment for patent data using [BERTopic](https://maartengr.github.io/BERTopic/index.html) and other LLMs.
 
-### 🌀 My Featured DevOps Projects
+### 🌀 My Featured Infrastructure Projects
 - 🔗 [**AWS Terraform**](https://github.com/novojitsaha/aws_terraform): A highly available and fault tolerant AWS architecture with Terraform.
   
 ### 💼 What I’m Looking For
