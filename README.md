@@ -24,7 +24,7 @@ I'm currently open to **part-time or freelance full stack software developer rol
 
 👨‍💼 Connect with me on → [LinkedIn](https://www.linkedin.com/in/novojitsaha/)
 
-### 🤪 A GIF that combines both a TV show and a feeling I enjoy:
+### 🤪 A GIF that combines both my favourite TV show and feeling:
 <div align="center">
   <img height="250" src="programming.gif"/>
 </div>
