@@ -15,10 +15,10 @@ I like to think of myself as a digital product builder, someone who enjoys takin
 - 🔗 [**AWS Terraform**](https://github.com/novojitsaha/aws_terraform): A highly available and fault tolerant AWS architecture with Terraform.
   
 ### 💼 What I’m Looking For
-I'm currently open to **part-time or freelance full stack software developer roles**, where I can contribute to real projects and grow as a builder.
+I'm currently open to **full-time software developer roles** within the Randstad or Twente Region, where I can contribute to real projects and grow as a builder.
 
 ### 🧠 Technologies I Enjoy
-`TypeScript` `React` `Node.js` `Go` `Python` `Java` `SpringBoot` `PostgreSQL` `Azure` `AWS` `Terraform`
+`TypeScript` `React` `Node.js` `Go` `Python` `Java` `C#` `PostgreSQL` `Azure` `AWS` `Terraform`
 
 📫 Feel free to reach out → [novojitsaha@hotmail.com](mailto:novojitsaha@hotmail.com)
 
